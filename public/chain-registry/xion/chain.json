@@ -42,17 +42,17 @@
   },
   "codebase": {
     "git_repo": "https://github.com/burnt-labs/xion",
-    "tag": "v32.0.0",
-    "recommended_version": "v32.0.0",
+    "tag": "v33.0.2",
+    "recommended_version": "v33.0.2",
     "language": {
       "type": "go",
       "version": "v1.26.10"
     },
     "binaries": {
-      "darwin/amd64": "https://github.com/burnt-labs/xion/releases/download/v32.0.0/xiond_32.0.0_darwin_amd64.tar.gz?checksum=sha256:97e3b4c0221521a4c738cacb696dabc56b1d99e8d53559ad2bb3b3a3a0f8599b",
-      "darwin/arm64": "https://github.com/burnt-labs/xion/releases/download/v32.0.0/xiond_32.0.0_darwin_arm64.tar.gz?checksum=sha256:3f75bd57c05710bba2628111ddb787359f11b9141d46ebc0fc9ca1ca22777a2d",
-      "linux/amd64": "https://github.com/burnt-labs/xion/releases/download/v32.0.0/xiond_32.0.0_linux_amd64.tar.gz?checksum=sha256:4a2e585553c8f48554903e5dda58daa95c7745b33abfa4870619296b3044cdcd",
-      "linux/arm64": "https://github.com/burnt-labs/xion/releases/download/v32.0.0/xiond_32.0.0_linux_arm64.tar.gz?checksum=sha256:92513f4b79e56a82745c5b13b13f362ae0bc4bc33f433a735eec78644bfb502b"
+      "darwin/amd64": "https://github.com/burnt-labs/xion/releases/download/v33.0.2/xiond_33.0.2_darwin_amd64.tar.gz?checksum=sha256:bb343a2128edd97ad3f2b5cd78e9112ef1cacb68bc82816a4a0913992096d0e1",
+      "darwin/arm64": "https://github.com/burnt-labs/xion/releases/download/v33.0.2/xiond_33.0.2_darwin_arm64.tar.gz?checksum=sha256:fdb56c3ca9d13314b7263f53cc5eb8d91ac1bc1176dc752385965a5ca02f143d",
+      "linux/amd64": "https://github.com/burnt-labs/xion/releases/download/v33.0.2/xiond_33.0.2_linux_amd64.tar.gz?checksum=sha256:102c7e012f410c4e126f7483595fc1a559778f8b844338007893215934f7754d",
+      "linux/arm64": "https://github.com/burnt-labs/xion/releases/download/v33.0.2/xiond_33.0.2_linux_arm64.tar.gz?checksum=sha256:07247409605da22ba206e6eb1270fc89c0b926c7cb360b452cc86f42e8f16120"
     },
     "sdk": {
       "type": "cosmos",
@@ -78,7 +78,7 @@
       "genesis_url": "https://raw.githubusercontent.com/burnt-labs/xion-mainnet-1/main/config/genesis.json"
     },
     "compatible_versions": [
-      "v32.0.0"
+      "v33.0.2"
     ]
   },
   "peers": {
