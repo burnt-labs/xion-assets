@@ -1,5 +1,12 @@
 name: PR Candidate Preview
 
+# Shared flow: preview below calls burnt-labs/github-workflows cloudflare-pr.yml.
+# Sanctioned bespoke piece: enable-preview-urls. The shared flow has no operation
+# that turns on Workers versioned preview URLs (the account subdomain setting), so
+# this one API call stays here until github-workflows grows one; revisit then.
+# It carries the same draft/fork guard as preview so a draft PR never writes the
+# Cloudflare setting, and it runs on Ubicloud like every direct job.
+
 on:
   pull_request:
     types: [opened, synchronize, reopened, ready_for_review]
@@ -14,7 +21,11 @@ permissions:
 jobs:
   enable-preview-urls:
     name: Enable Worker preview URLs
-    runs-on: ubuntu-latest
+    if: >-
+      github.event_name != 'pull_request' ||
+      (github.event.pull_request.draft == false &&
+       github.event.pull_request.head.repo.fork == false)
+    runs-on: ubicloud-standard-2
     environment: production
     steps:
       - name: Enable versioned preview URLs
@@ -33,10 +44,6 @@ jobs:
 
   preview:
     needs: enable-preview-urls
-    if: >-
-      github.event_name != 'pull_request' ||
-      (github.event.pull_request.draft == false &&
-       github.event.pull_request.head.repo.fork == false)
     uses: burnt-labs/github-workflows/.github/workflows/cloudflare-pr.yml@dc9c30663c189d24c1346a3f96f1457e3bb526c6 # v1.3.4
     secrets:
       cloudflare-account-id: ${{ secrets.BURNT_CLOUDFLARE_ACCOUNT_ID }}
