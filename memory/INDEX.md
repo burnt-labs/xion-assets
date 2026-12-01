@@ -3,4 +3,4 @@
 _Generated; do not edit by hand. Read full notes with memory_read._
 
 ## gotcha
-- **Registry release tags and artifact versions use different prefixes** (`registry-release-tag-and-artifact-version`) ["{.github/workflows/update-*-chain-registry.yaml,public/chain-registry/**/*.json}"] — Xion download directories retain the release tag's leading `
+- **Release binary filenames use an unprefixed version, not the Git tag** (`release-binary-tag-version-separation`) ["{.github/workflows/update-*-chain-registry.yaml,public/chain-registry/**}"] — Xion release URLs retain `v` in the download directory but o
