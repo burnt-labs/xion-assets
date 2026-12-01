@@ -60,6 +60,11 @@ jobs:
           mkdir -p chain-registry/xion
           cp -r xion-assets/public/chain-registry/xion/* chain-registry/xion/
 
+          # verUSD is priced from SBC's CoinGecko ID inside xion-assets only. Upstream
+          # must not carry it (see README, "verUSD pricing reference").
+          sed -i '/^ *"coingecko_id": "stable-coin-2",$/d' chain-registry/xion/assetlist.json
+          jq empty chain-registry/xion/assetlist.json
+
       - name: Check for changes and commit
         id: commit_changes
         working-directory: chain-registry

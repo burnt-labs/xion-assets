@@ -4,22 +4,26 @@ This template should help get you started developing with Vue 3 in Vite.
 
 ## verUSD pricing reference
 
-The verUSD entries in `public/chain-registry/xion/assetlist.json` (mainnet) and
-`public/chain-registry/testnets/xiontestnet2/assetlist.json` (testnet) use
-`coingecko_id: "stable-coin-2"`, the API ID for
-[Stable Coin (SBC) on CoinGecko](https://www.coingecko.com/en/coins/stable-coin-2).
-The Keplr mainnet config (`public/keplr/cosmos/xion-mainnet.json`) uses the same
-ID as `coinGeckoId`.
+verUSD has no CoinGecko listing of its own. The served asset lists
+(`public/chain-registry/xion/assetlist.json` and
+`public/chain-registry/testnets/xiontestnet2/assetlist.json`) use
+`coingecko_id: "stable-coin-2"`, the ID for
+[Stable Coin (SBC) on CoinGecko](https://www.coingecko.com/en/coins/stable-coin-2),
+so the account dashboard can price verUSD. This is an internal, temporary
+reference (approved on 2026-10-05 in REL-412), not a verified relationship:
+Brale issues both tokens, but they are separate assets (Brale lists `SBC` and
+`verUSD` as distinct value types). It values verUSD at SBC's market USD price;
+it is not a fixed $1 price or a verUSD market quote.
 
-This is a temporary pricing reference, approved on 2026-10-05 because verUSD is
-created through Brale and based on SBC. It values verUSD at SBC's market USD
-price; it is not a fixed $1 price or a verUSD market quote. verUSD keeps its own
-denom, name, symbol, decimals and logo; the reference does not license SBC
-branding for verUSD.
+It is never published upstream. The sync workflows
+(`sync-mainnet-to-cosmos.yaml`, `sync-testnet-to-cosmos.yaml`) delete that line
+from the copy they send to `cosmos/chain-registry`, and the Keplr config
+(`public/keplr/cosmos/xion-mainnet.json`) carries no `coinGeckoId` for verUSD.
 
-Once verUSD has its own CoinGecko listing, verify its API ID and replace
-`stable-coin-2` in these files (and in the upstream `cosmos/chain-registry` and
-`chainapsis/keplr-chain-registry` entries), then update this section.
+Once verUSD has its own CoinGecko listing, verify its API ID, replace
+`stable-coin-2` in both asset lists, remove the strip step from both sync
+workflows, add the ID to the Keplr config and the upstream registries, and
+remove this section.
 
 ## Recommended IDE Setup
 
