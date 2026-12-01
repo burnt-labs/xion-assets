@@ -75,3 +75,10 @@ When chain registry data needs manual updates:
 | `CLAUDE_API_KEY` | AI PR bot |
 | `GEMFURY_API_TOKEN` | Package testing |
 | `NOTIFY_DEVOPS_SLACK_APP_BOT_TOKEN` | Slack notifications |
+
+## Learned rules
+
+<!-- tribunal:learned-rules:start -->
+- Use `runs-on: ubicloud-standard-2` for direct GitHub Actions jobs; do not introduce GitHub-hosted runner labels such as `ubuntu-latest`.
+- When updating registry binaries in `chain.json` and `versions.json`, retain the leading `v` in the release download directory but omit it from the archive filename (for example, `download/v33.0.2-rc2/xiond_33.0.2-rc2_linux_amd64.tar.gz`); verify all four platform URLs resolve and their SHA-256 values match the release's `xiond-<version-without-v>-checksums.txt`.
+<!-- tribunal:learned-rules:end -->
