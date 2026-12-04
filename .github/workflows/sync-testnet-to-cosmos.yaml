@@ -4,6 +4,8 @@ name: Sync Testnet to Cosmos Chain Registry
 # for xion testnet releases. It requires a classic GitHub token.
 
 on:
+  # Manual run: re-sync after a failure without a new assets commit.
+  workflow_dispatch:
   push:
     branches:
       - main
