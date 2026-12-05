@@ -42,17 +42,17 @@
   },
   "codebase": {
     "git_repo": "https://github.com/burnt-labs/xion",
-    "tag": "v33.0.2",
-    "recommended_version": "v33.0.2",
+    "tag": "v34.0.0",
+    "recommended_version": "v34.0.0",
     "language": {
       "type": "go",
       "version": "v1.26.10"
     },
     "binaries": {
-      "darwin/amd64": "https://github.com/burnt-labs/xion/releases/download/v33.0.2/xiond_33.0.2_darwin_amd64.tar.gz?checksum=sha256:bb343a2128edd97ad3f2b5cd78e9112ef1cacb68bc82816a4a0913992096d0e1",
-      "darwin/arm64": "https://github.com/burnt-labs/xion/releases/download/v33.0.2/xiond_33.0.2_darwin_arm64.tar.gz?checksum=sha256:fdb56c3ca9d13314b7263f53cc5eb8d91ac1bc1176dc752385965a5ca02f143d",
-      "linux/amd64": "https://github.com/burnt-labs/xion/releases/download/v33.0.2/xiond_33.0.2_linux_amd64.tar.gz?checksum=sha256:102c7e012f410c4e126f7483595fc1a559778f8b844338007893215934f7754d",
-      "linux/arm64": "https://github.com/burnt-labs/xion/releases/download/v33.0.2/xiond_33.0.2_linux_arm64.tar.gz?checksum=sha256:07247409605da22ba206e6eb1270fc89c0b926c7cb360b452cc86f42e8f16120"
+      "darwin/amd64": "https://github.com/burnt-labs/xion/releases/download/v34.0.0/xiond_v34.0.0_darwin_amd64.tar.gz?checksum=sha256:de9e9777a80db2dd158957377d7da20e0d8a1671b14373a780aa7bc43e0c98c8",
+      "darwin/arm64": "https://github.com/burnt-labs/xion/releases/download/v34.0.0/xiond_v34.0.0_darwin_arm64.tar.gz?checksum=sha256:ea6c2d1afdab67c09147be3caef6288cfc92cb0c0f5daceeec3197f2b3107792",
+      "linux/amd64": "https://github.com/burnt-labs/xion/releases/download/v34.0.0/xiond_v34.0.0_linux_amd64.tar.gz?checksum=sha256:723a4491188b3bbb2f378f33fe35f53e54a3a7cb072e1f934296b12c44518bc3",
+      "linux/arm64": "https://github.com/burnt-labs/xion/releases/download/v34.0.0/xiond_v34.0.0_linux_arm64.tar.gz?checksum=sha256:e0562132232606f222e9da2fef983ab07e0db1118201d973a1fc24709680e0a4"
     },
     "sdk": {
       "type": "cosmos",
@@ -60,17 +60,17 @@
     },
     "consensus": {
       "type": "cometbft",
-      "version": "v0.40.0"
+      "version": "v0.40.1"
     },
     "cosmwasm": {
-      "version": "v0.70.5",
+      "version": "v0.70.4",
       "repo": "https://github.com/burnt-labs/wasmd",
       "tag": "v0.70.5-xion.4",
       "enabled": true
     },
     "ibc": {
       "type": "go",
-      "version": "v11",
+      "version": "v11.0.0-20261019144822-2757a8778d05",
       "repo": "https://github.com/cosmos/ibc-go",
       "tag": "v11.0.0-20261019144822-2757a8778d05"
     },
