@@ -648,6 +648,49 @@
                 "repo": "https://github.com/cosmos/ibc-go",
                 "tag": "v11.0.0-20261019144822-2757a8778d05"
             }
+        },
+        {
+            "name": "v34",
+            "tag": "v34.0.0-rc3",
+            "recommended_version": "v34.0.0-rc3",
+            "compatible_versions": [
+                "v34.0.0-rc3",
+                "v34.0.0"
+            ],
+            "height": 20927339,
+            "proposal": 68,
+            "language": {
+                "type": "go",
+                "version": "v1.26.10"
+            },
+            "binaries": {
+                "darwin/amd64": "https://github.com/burnt-labs/xion/releases/download/v34.0.0-rc3/xiond_34.0.0-rc3_darwin_amd64.tar.gz?checksum=sha256:86efbef1aca25a5719afd3812abf1557d285765f3bd243bb40ffc8ce6959d0c4",
+                "darwin/arm64": "https://github.com/burnt-labs/xion/releases/download/v34.0.0-rc3/xiond_34.0.0-rc3_darwin_arm64.tar.gz?checksum=sha256:e60049a05247a008c96a71fdb2ebaa75587e80e91a9a874829a741da5463a45e",
+                "linux/amd64": "https://github.com/burnt-labs/xion/releases/download/v34.0.0-rc3/xiond_34.0.0-rc3_linux_amd64.tar.gz?checksum=sha256:f6a82ac35af160e66f5c05ee1a62b2b88851a2d1febea524042dcf51eb191359",
+                "linux/arm64": "https://github.com/burnt-labs/xion/releases/download/v34.0.0-rc3/xiond_34.0.0-rc3_linux_arm64.tar.gz?checksum=sha256:0bc2afa03e249dc285a026ef3ce9dc354074d37fc6363f8d18673653908e7bc7"
+            },
+            "sdk": {
+                "type": "cosmos",
+                "version": "v0.55.2",
+                "repo": "https://github.com/burnt-labs/cosmos-sdk",
+                "tag": "v0.55.2-xion.1"
+            },
+            "consensus": {
+                "type": "cometbft",
+                "version": "v0.40.1"
+            },
+            "cosmwasm": {
+                "version": "v0.70.6",
+                "repo": "https://github.com/burnt-labs/wasmd",
+                "tag": "v0.70.6-xion.1",
+                "enabled": true
+            },
+            "ibc": {
+                "type": "go",
+                "version": "v11",
+                "repo": "https://github.com/cosmos/ibc-go",
+                "tag": "v11.0.0-20261019144822-2757a8778d05"
+            }
         }
     ]
 }
