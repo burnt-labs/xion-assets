@@ -1,9 +1,7 @@
 {
   "files": {
-    "memory/INDEX.md": "03bbe45ed80d5377bda707d70e8378c866356f492f8dbc81bba0bd93cdea859c",
-    "memory/notes/release-binary-tag-version-separation.md": "de6886cfee86779e5950f7b3694451938757913a2205bd5687d6c84e2e0e4c77",
-    "stats.json": "ffe88546b2f4c9167b5a1f1a49474cc776b8a6fe7435b8e92c5276cc3db484ec"
+    "stats.json": "5d363accbe82000c75508c7666d45fc21f818113d0ee3d81921c16c1e7e125e1"
   },
-  "sealed": "ea6e13efaa9053fc1c1b18fed034d0a25840cdb5",
+  "sealed": "0f598b983da04a95d6f9a8d79f02250a6235ce33",
   "version": 1
 }
