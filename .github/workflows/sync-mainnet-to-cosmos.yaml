@@ -46,9 +46,6 @@ jobs:
           git remote add upstream https://github.com/cosmos/chain-registry.git
           git fetch upstream master
 
-          # Keep fork's master in sync with upstream master
-          git push origin upstream/master:refs/heads/master
-
           # Create branch based on upstream master so PRs are clean
           NEW_BRANCH="xion/mainnet-sync-$(date +%Y%m%d-%H%M%S)"
           echo "new_branch=$NEW_BRANCH" >> $GITHUB_OUTPUT
