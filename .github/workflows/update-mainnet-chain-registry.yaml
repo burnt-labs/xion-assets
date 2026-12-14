@@ -20,7 +20,7 @@ jobs:
       pull-requests: write
     steps:
       - name: Checkout xion-assets
-        uses: actions/checkout@v4
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           fetch-depth: 0
@@ -105,7 +105,7 @@ jobs:
           echo "  Go: v${GO_VERSION}"
 
       - name: Checkout xion-mainnet-1 to get proposal info
-        uses: actions/checkout@v4
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: burnt-labs/xion-mainnet-1
           path: xion-mainnet-1-temp

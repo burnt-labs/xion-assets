@@ -74,7 +74,7 @@ jobs:
       DEB_VERSION: ${{ needs.get-latest-versions.outputs.deb_version }}
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Build and test DEB package
         working-directory: test-gemfury-packages
@@ -119,7 +119,7 @@ jobs:
       RPM_VERSION: ${{ needs.get-latest-versions.outputs.rpm_version }}
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Build and test RPM package
         working-directory: test-gemfury-packages
@@ -168,7 +168,7 @@ jobs:
       APK_VERSION: ${{ needs.get-latest-versions.outputs.apk_version }}
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Build and test APK package
         working-directory: test-gemfury-packages
