@@ -20,6 +20,17 @@ jobs:
       pull-requests: write
 
     steps:
+      - name: Create token for burnt-labs/chain-registry (fork)
+        id: fork-token
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+        with:
+          client-id: ${{ secrets.CHAIN_REGISTRY_SYNC_APP_CLIENT_ID }}
+          private-key: ${{ secrets.CHAIN_REGISTRY_SYNC_APP_PRIVATE_KEY }}
+          owner: burnt-labs
+          repositories: chain-registry
+          permission-contents: write
+          permission-workflows: write
+
       - name: Check out -> xion-assets repo
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -29,7 +40,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: burnt-labs/chain-registry
-          token: ${{ secrets.GH_TOKEN_FOR_RELEASE_AUTOMATION }}
+          token: ${{ steps.fork-token.outputs.token }}
           fetch-depth: 0
           path: chain-registry
 
@@ -46,8 +57,8 @@ jobs:
           git remote add upstream https://github.com/cosmos/chain-registry.git
           git fetch upstream master
 
-          # Keep fork's master in sync with upstream master
-          git push origin upstream/master:refs/heads/master
+          # The fork's master is not updated here: burnt-labs rules require a pull request for it
+          # (and for **/main). The sync branch below is based on upstream/master directly.
 
           # Create branch based on upstream master so PRs are clean
           NEW_BRANCH="xion/testnet-sync-$(date +%Y%m%d-%H%M%S)"
@@ -91,6 +102,7 @@ jobs:
       - name: Create Pull Request
         if: steps.commit_changes.outputs.changes_made == 'true'
         env:
+          # The fork-only App cannot open pull requests on cosmos/chain-registry.
           GH_TOKEN: ${{ secrets.GH_TOKEN_FOR_RELEASE_AUTOMATION_2 }}
           NEW_BRANCH: ${{ steps.create_branch.outputs.new_branch }}
         working-directory: chain-registry
@@ -111,13 +123,3 @@ jobs:
           else
             echo "Failed to create PR, it may already exist or there was an error"
           fi
-
-      - name: Update fork's xion/main to match PR branch
-        if: steps.commit_changes.outputs.changes_made == 'true'
-        working-directory: chain-registry
-        run: |
-          set -Eeuo pipefail
-
-          git push origin ${{ steps.create_branch.outputs.new_branch }}:refs/heads/xion/main
-
-
