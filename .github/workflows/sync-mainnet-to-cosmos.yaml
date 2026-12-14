@@ -20,6 +20,17 @@ jobs:
       pull-requests: write
 
     steps:
+      - name: Create token for burnt-labs/chain-registry (fork)
+        id: fork-token
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+        with:
+          client-id: ${{ secrets.CHAIN_REGISTRY_SYNC_APP_CLIENT_ID }}
+          private-key: ${{ secrets.CHAIN_REGISTRY_SYNC_APP_PRIVATE_KEY }}
+          owner: burnt-labs
+          repositories: chain-registry
+          permission-contents: write
+          permission-workflows: write
+
       - name: Check out -> xion-assets repo
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -29,7 +40,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: burnt-labs/chain-registry
-          token: ${{ secrets.GH_TOKEN_FOR_RELEASE_AUTOMATION }}
+          token: ${{ steps.fork-token.outputs.token }}
           fetch-depth: 0
           path: chain-registry
 
@@ -91,6 +102,7 @@ jobs:
       - name: Create Pull Request
         if: steps.commit_changes.outputs.changes_made == 'true'
         env:
+          # The fork-only App cannot open pull requests on cosmos/chain-registry.
           GH_TOKEN: ${{ secrets.GH_TOKEN_FOR_RELEASE_AUTOMATION_2 }}
           NEW_BRANCH: ${{ steps.create_branch.outputs.new_branch }}
         working-directory: chain-registry
