@@ -21,12 +21,12 @@ jobs:
 
     steps:
       - name: Check out -> xion-assets repo
-        uses: actions/checkout@v4
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           path: xion-assets
 
       - name: Check out -> burnt-labs/chain-registry (fork)
-        uses: actions/checkout@v4
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: burnt-labs/chain-registry
           token: ${{ secrets.GH_TOKEN_FOR_RELEASE_AUTOMATION }}
