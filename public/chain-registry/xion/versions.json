@@ -649,15 +649,15 @@
       },
       "cosmwasm": {
         "version": "v0.70.5",
-      "repo": "https://github.com/burnt-labs/wasmd",
-      "tag": "v0.70.5-xion.4",
+        "repo": "https://github.com/burnt-labs/wasmd",
+        "tag": "v0.70.5-xion.4",
         "enabled": true
       },
       "ibc": {
         "type": "go",
         "version": "v11",
-      "repo": "https://github.com/cosmos/ibc-go",
-      "tag": "v11.0.0-20261019144822-2757a8778d05"
+        "repo": "https://github.com/cosmos/ibc-go",
+        "tag": "v11.0.0-20261019144822-2757a8778d05"
       }
     },
     {
@@ -740,6 +740,42 @@
         "version": "v11",
         "repo": "https://github.com/cosmos/ibc-go",
         "tag": "v11.0.0-20261019144822-2757a8778d05"
+      }
+    },
+    {
+      "name": "v35",
+      "tag": "v35.0.0",
+      "recommended_version": "v35.0.0",
+      "compatible_versions": [
+        "v35.0.0"
+      ],
+      "height": 0,
+      "proposal": 0,
+      "language": {
+        "type": "go",
+        "version": "v1.26.12"
+      },
+      "binaries": {
+        "darwin/amd64": "https://github.com/burnt-labs/xion/releases/download/v35.0.0/xiond_v35.0.0_darwin_amd64.tar.gz?checksum=sha256:d8217ead1537324f61a312b5568430fbad49dae7113e8aad2c6093f94bb2e388",
+        "darwin/arm64": "https://github.com/burnt-labs/xion/releases/download/v35.0.0/xiond_v35.0.0_darwin_arm64.tar.gz?checksum=sha256:7cf01339a729c3bf907b3705100bfbe532505a8b9323cfb2c9f42fc0aed17be2",
+        "linux/amd64": "https://github.com/burnt-labs/xion/releases/download/v35.0.0/xiond_v35.0.0_linux_amd64.tar.gz?checksum=sha256:d053e96c9847e4a9d523799c8e10ceec42899fa7261e4ac5d4680937420e4249",
+        "linux/arm64": "https://github.com/burnt-labs/xion/releases/download/v35.0.0/xiond_v35.0.0_linux_arm64.tar.gz?checksum=sha256:a41a07ba4066b6156ec87c8eb564f022b8e68b83d86748dd08551705da977fd2"
+      },
+      "sdk": {
+        "type": "cosmos",
+        "version": "v0.55.0"
+      },
+      "consensus": {
+        "type": "cometbft",
+        "version": "v0.40.1"
+      },
+      "cosmwasm": {
+        "version": "v0.70.4",
+        "enabled": true
+      },
+      "ibc": {
+        "type": "go",
+        "version": "v11.2.0"
       }
     }
   ]
