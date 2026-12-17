@@ -49,21 +49,21 @@
   },
   "codebase": {
     "git_repo": "https://github.com/burnt-labs/xion",
-    "tag": "v34.0.0-rc3",
-    "recommended_version": "v34.0.0-rc3",
+    "tag": "v35.0.0-rc5",
+    "recommended_version": "v35.0.0-rc5",
     "language": {
       "type": "go",
-      "version": "v1.26.10"
+      "version": "v1.26.12"
     },
     "binaries": {
-      "darwin/amd64": "https://github.com/burnt-labs/xion/releases/download/v34.0.0-rc3/xiond_34.0.0-rc3_darwin_amd64.tar.gz?checksum=sha256:86efbef1aca25a5719afd3812abf1557d285765f3bd243bb40ffc8ce6959d0c4",
-      "darwin/arm64": "https://github.com/burnt-labs/xion/releases/download/v34.0.0-rc3/xiond_34.0.0-rc3_darwin_arm64.tar.gz?checksum=sha256:e60049a05247a008c96a71fdb2ebaa75587e80e91a9a874829a741da5463a45e",
-      "linux/amd64": "https://github.com/burnt-labs/xion/releases/download/v34.0.0-rc3/xiond_34.0.0-rc3_linux_amd64.tar.gz?checksum=sha256:f6a82ac35af160e66f5c05ee1a62b2b88851a2d1febea524042dcf51eb191359",
-      "linux/arm64": "https://github.com/burnt-labs/xion/releases/download/v34.0.0-rc3/xiond_34.0.0-rc3_linux_arm64.tar.gz?checksum=sha256:0bc2afa03e249dc285a026ef3ce9dc354074d37fc6363f8d18673653908e7bc7"
+      "darwin/amd64": "https://github.com/burnt-labs/xion/releases/download/v35.0.0-rc5/xiond_v35.0.0-rc5_darwin_amd64.tar.gz?checksum=sha256:f4091cd536654f95f0b7b4f38561c9ae4eb5550b06cc44303c2aabdf5b2fcbea",
+      "darwin/arm64": "https://github.com/burnt-labs/xion/releases/download/v35.0.0-rc5/xiond_v35.0.0-rc5_darwin_arm64.tar.gz?checksum=sha256:fddb34398e719079cff9213e5edbe247fd41c43bdd92a1161061900850e0058f",
+      "linux/amd64": "https://github.com/burnt-labs/xion/releases/download/v35.0.0-rc5/xiond_v35.0.0-rc5_linux_amd64.tar.gz?checksum=sha256:2cc65394f878509c95892cde8c39c4f08541b748f4fc0525d01f39fce9c4985d",
+      "linux/arm64": "https://github.com/burnt-labs/xion/releases/download/v35.0.0-rc5/xiond_v35.0.0-rc5_linux_arm64.tar.gz?checksum=sha256:3dd0b788eb411b2022ec0ea989e3219203f430f18bf32b1bab3dbfd84aa339d0"
     },
     "sdk": {
       "type": "cosmos",
-      "version": "v0.55.2",
+      "version": "v0.55.0",
       "repo": "https://github.com/burnt-labs/cosmos-sdk",
       "tag": "v0.55.2-xion.1"
     },
@@ -72,14 +72,14 @@
       "version": "v0.40.1"
     },
     "cosmwasm": {
-      "version": "v0.70.6",
+      "version": "v0.70.4",
       "repo": "https://github.com/burnt-labs/wasmd",
       "tag": "v0.70.6-xion.1",
       "enabled": true
     },
     "ibc": {
       "type": "go",
-      "version": "v11",
+      "version": "v11.2.0",
       "repo": "https://github.com/cosmos/ibc-go",
       "tag": "v11.0.0-20261019144822-2757a8778d05"
     },
@@ -96,7 +96,7 @@
       {
         "id": "20e1000e88125698264454a884812746c2eb4807",
         "address": "testnet-seeds.lavenderfive.com:22356",
-        "provider": "Lavender.Five Nodes \ud83d\udc1d"
+        "provider": "Lavender.Five Nodes 🐝"
       },
       {
         "id": "ade4d8bc8cbe014af6ebdf3cb7b1e9ad36f412c0",
@@ -141,11 +141,11 @@
     "rpc": [
       {
         "address": "https://rpc.xion-testnet-2.burnt.com:443",
-        "provider": "\ud83d\udd25BurntLabs\ud83d\udd25"
+        "provider": "🔥BurntLabs🔥"
       },
       {
         "address": "https://testnet-2-rpc.xion-api.com:443",
-        "provider": "Lavender.Five Nodes \ud83d\udc1d"
+        "provider": "Lavender.Five Nodes 🐝"
       },
       {
         "address": "https://xion-testnet-rpc.polkachu.com:443",
@@ -159,11 +159,11 @@
     "rest": [
       {
         "address": "https://api.xion-testnet-2.burnt.com",
-        "provider": "\ud83d\udd25BurntLabs\ud83d\udd25"
+        "provider": "🔥BurntLabs🔥"
       },
       {
         "address": "https://testnet-2-api.xion-api.com",
-        "provider": "Lavender.Five Nodes \ud83d\udc1d"
+        "provider": "Lavender.Five Nodes 🐝"
       },
       {
         "address": "https://xion-testnet-api.polkachu.com",
@@ -177,11 +177,11 @@
     "grpc": [
       {
         "address": "grpc.xion-testnet-2.burnt.com:443",
-        "provider": "\ud83d\udd25BurntLabs\ud83d\udd25"
+        "provider": "🔥BurntLabs🔥"
       },
       {
         "address": "testnet-2-grpc.xion-api.com:443",
-        "provider": "Lavender.Five Nodes \ud83d\udc1d"
+        "provider": "Lavender.Five Nodes 🐝"
       },
       {
         "address": "xion-testnet-grpc.polkachu.com:22390",
