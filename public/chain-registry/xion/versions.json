@@ -39,7 +39,7 @@
       }
     },
     {
-      "name": "v0.3.9",
+      "name": "v6",
       "tag": "v6.0.1",
       "recommended_version": "v6.0.1",
       "compatible_versions": [
@@ -157,7 +157,7 @@
         "v11.0.1",
         "v11.0.2"
       ],
-      "height": 3131464,
+      "height": 3150000,
       "proposal": 7,
       "consensus": {
         "type": "cometbft",
@@ -269,7 +269,7 @@
         "v17.1.1"
       ],
       "height": 5942000,
-      "proposal": 24,
+      "proposal": 25,
       "language": {
         "type": "go",
         "version": "v1.23"
@@ -522,8 +522,8 @@
       "compatible_versions": [
         "v29.0.1"
       ],
-      "height": 0,
-      "proposal": 0,
+      "height": 20665000,
+      "proposal": 57,
       "language": {
         "type": "go",
         "version": "v1.25.3"
@@ -558,8 +558,8 @@
       "compatible_versions": [
         "v30.0.0"
       ],
-      "height": 0,
-      "proposal": 0,
+      "height": 21889000,
+      "proposal": 58,
       "language": {
         "type": "go",
         "version": "v1.25.3"
