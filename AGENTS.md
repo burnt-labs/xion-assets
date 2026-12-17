@@ -29,13 +29,6 @@ sources/              # Data sources (chain-registry, keplr, chainlist, xion-exp
 4. Updates `public/chain-registry/xion/chain.json` codebase section
 5. Creates a PR
 
-### `sync_to_cosmos_chain_registry.yaml`
-
-**Triggered by:** Push to `main` (path filter: `public/chain-registry/**`)
-
-**What it does:**
-- Creates PRs to `cosmos/chain-registry` and `burnt-labs/chain-registry` with updated xion chain data
-
 ### `ai_pr_bot.yaml`
 
 AI-assisted PR review on pull request events.
@@ -54,17 +47,14 @@ Tests that Gemfury-distributed packages install correctly.
 
 ## Downstream Triggers
 
-| Target | How | Condition |
-|--------|-----|-----------|
-| `cosmos/chain-registry` | PR via `sync_to_cosmos_chain_registry.yaml` | Push to main with chain-registry changes |
-| `burnt-labs/chain-registry` | PR via `sync_to_cosmos_chain_registry.yaml` | Push to main with chain-registry changes |
+None. Nothing here opens PRs on `cosmos/chain-registry` (the sync workflows were removed on 2026-12-17; see README, "Upstream registry files").
 
 ## Updating Chain Registry Manually
 
 When chain registry data needs manual updates:
 1. Edit `public/chain-registry/xion/chain.json` — update `codebase.tag`, `recommended_version`, binaries, SDK versions
 2. Edit `public/chain-registry/xion/versions.json` — add new version entry
-3. Push to main → `sync_to_cosmos_chain_registry.yaml` will create PRs upstream
+3. Mirror the same change upstream in one signed PR from `burnt-labs/chain-registry`, built on upstream's current files (README, "Upstream registry files")
 
 ## Secrets Required
 
