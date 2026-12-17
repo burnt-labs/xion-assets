@@ -776,6 +776,7 @@
       "tag": "v35.0.0-rc6",
       "recommended_version": "v35.0.0-rc6",
       "compatible_versions": [
+        "v35.0.0-rc5",
         "v35.0.0-rc6"
       ],
       "height": 21783000,
