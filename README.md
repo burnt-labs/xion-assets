@@ -25,6 +25,16 @@ Once verUSD has its own CoinGecko listing, verify its API ID, replace
 workflows, add the ID to the Keplr config and the upstream registries, and
 remove this section.
 
+## Upstream registry files
+
+`public/chain-registry/xion/` and `public/chain-registry/testnets/xiontestnet2/`
+are copied wholesale into `cosmos/chain-registry` by the sync workflows, so keep
+them byte-identical to upstream apart from the lines the workflows strip
+(`stable-coin-2` on verUSD, and `elys-network` on the mainnet ELYS IBC asset).
+Fields upstream maintains (the `x` socials key, the `USDC.n` symbol for Noble
+USDC, community peers, APIs, explorers and snapshots) must not be changed here.
+Before editing, pull the current upstream file and apply your change on top of it.
+
 ## Recommended IDE Setup
 
 [VSCode](https://code.visualstudio.com/) + [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).

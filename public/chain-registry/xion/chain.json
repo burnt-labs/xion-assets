@@ -86,6 +86,11 @@
   "peers": {
     "seeds": [
       {
+        "id": "ebc272824924ea1a27ea3183dd0b9ba713494f83",
+        "address": "xion-mainnet-seed.autostake.com:27596",
+        "provider": "AutoStake 🛡️ Slash Protected"
+      },
+      {
         "id": "20e1000e88125698264454a884812746c2eb4807",
         "address": "seeds.lavenderfive.com:22356",
         "provider": "Lavender.Five Nodes 🐝"
@@ -94,18 +99,28 @@
         "id": "ade4d8bc8cbe014af6ebdf3cb7b1e9ad36f412c0",
         "address": "seeds.polkachu.com:22356",
         "provider": "Polkachu"
-      },
-      {
-        "id": "e4bd1c9ec11cdceb438a16bdc7c49e4d4ebbfbce",
-        "address": "xion-mainnet-seed.itrocket.net:24656",
-        "provider": "ITRocket"
       }
     ],
     "persistent_peers": [
       {
+        "id": "ebc272824924ea1a27ea3183dd0b9ba713494f83",
+        "address": "xion-mainnet-peer.autostake.com:27596",
+        "provider": "AutoStake 🛡️ Slash Protected"
+      },
+      {
+        "id": "20e1000e88125698264454a884812746c2eb4807",
+        "address": "seeds.lavenderfive.com:22356",
+        "provider": "Lavender.Five Nodes 🐝"
+      },
+      {
         "id": "cc90aceb84a07b2bd4fe1dce3c1542a3900cf2f8",
         "address": "65.109.122.90:26656",
         "provider": "Blockval"
+      },
+      {
+        "id": "d27cde0c62024a05d46fe375cb91956584fa69a4",
+        "address": "15.235.115.151:18400",
+        "provider": "Cosmostation"
       },
       {
         "id": "c36b658e1e2725542faa14063bfe4f9659286406",
@@ -118,9 +133,14 @@
         "provider": "Nodes.Guru"
       },
       {
-        "id": "7b689a51064007d0da05384b1ae6037dca9aae85",
-        "address": "xion-mainnet-peer.itrocket.net:24656",
-        "provider": "ITRocket"
+        "id": "5f5cfac5c38506fbb4275c19e87c4107ec48808d",
+        "address": "65.21.198.100:12956",
+        "provider": "nodex.one"
+      },
+      {
+        "id": "766af9cd08365704f7962d3071d1a9c684a88005",
+        "address": "95.217.224.124:43656",
+        "provider": "stakeLab"
       }
     ]
   },
@@ -131,16 +151,28 @@
         "provider": "🔥BurntLabs🔥"
       },
       {
+        "address": "https://xion-rpc.lavenderfive.com:443",
+        "provider": "Lavender.Five Nodes 🐝"
+      },
+      {
         "address": "https://rpc-burnt.imperator.co:443",
         "provider": "Imperator.co"
       },
       {
-        "address": "https://xion-rpc.polkachu.com:443",
-        "provider": "Polkachu"
+        "address": "https://xion-mainnet-rpc.autostake.com:443",
+        "provider": "AutoStake 🛡️ Slash Protected"
       },
       {
-        "address": "https://xion-mainnet-rpc.itrocket.net:443",
-        "provider": "ITRocket"
+        "address": "https://rpc.xion.nodestake.org:443",
+        "provider": "NodeStake"
+      },
+      {
+        "address": "https://xion-rpc.kingnodes.com:443",
+        "provider": "kingnodes 👑"
+      },
+      {
+        "address": "https://verona-rpc.polkachu.com:443",
+        "provider": "Polkachu"
       }
     ],
     "rest": [
@@ -149,16 +181,28 @@
         "provider": "🔥BurntLabs🔥"
       },
       {
+        "address": "https://xion-api.lavenderfive.com",
+        "provider": "Lavender.Five Nodes 🐝"
+      },
+      {
         "address": "https://lcd-burnt.imperator.co",
         "provider": "Imperator.co"
       },
       {
-        "address": "https://xion-api.polkachu.com",
-        "provider": "Polkachu"
+        "address": "https://xion-mainnet-lcd.autostake.com",
+        "provider": "AutoStake 🛡️ Slash Protected"
       },
       {
-        "address": "https://xion-mainnet-api.itrocket.net",
-        "provider": "ITRocket"
+        "address": "https://api.xion.nodestake.org",
+        "provider": "NodeStake"
+      },
+      {
+        "address": "https://xion-rest.kingnodes.com",
+        "provider": "kingnodes 👑"
+      },
+      {
+        "address": "https://verona-api.polkachu.com",
+        "provider": "Polkachu"
       }
     ],
     "grpc": [
@@ -167,12 +211,24 @@
         "provider": "🔥BurntLabs🔥"
       },
       {
-        "address": "xion-grpc.polkachu.com:22390",
-        "provider": "Polkachu"
+        "address": "xion-grpc.lavenderfive.com:443",
+        "provider": "Lavender.Five Nodes 🐝"
       },
       {
-        "address": "xion-mainnet-grpc.itrocket.net:443",
-        "provider": "ITRocket"
+        "address": "xion-mainnet-grpc.autostake.com:443",
+        "provider": "AutoStake 🛡️ Slash Protected"
+      },
+      {
+        "address": "grpc.xion.nodestake.org:443",
+        "provider": "NodeStake"
+      },
+      {
+        "address": "xion-grpc.kingnodes.com:443",
+        "provider": "kingnodes 👑"
+      },
+      {
+        "address": "verona-grpc.polkachu.com:22390",
+        "provider": "Polkachu"
       }
     ]
   },
@@ -196,16 +252,28 @@
       "account_page": "https://staking-explorer.com/account.php?chain=xion&addr=${accountAddress}"
     },
     {
+      "kind": "NodeStake",
+      "url": "https://explorer.nodestake.org/xion",
+      "tx_page": "https://explorer.nodestake.org/xion/tx/${txHash}",
+      "account_page": "https://explorer.nodestake.org/xion/account/${accountAddress}"
+    },
+    {
       "kind": "Nodes.Guru",
       "url": "https://xion.explorers.guru",
       "tx_page": "https://xion.explorers.guru/transactions/${txHash}",
       "account_page": "https://xion.explorers.guru//account/${accountAddress}"
     },
     {
-      "kind": "ITRocket",
-      "url": "https://mainnet.itrocket.net/xion",
-      "tx_page": "https://mainnet.itrocket.net/xion/tx/${txHash}",
-      "account_page": "https://mainnet.itrocket.net/xion/account/${accountAddress}"
+      "kind": "moon-runners",
+      "url": "https://moon-runners.net/xion/mainnet",
+      "tx_page": "https://moon-runners.net/xion/mainnet/finder?search=${txHash}",
+      "account_page": "https://moon-runners.net/xion/mainnet/finder?search=${accountAddress}"
+    },
+    {
+      "kind": "Valopers",
+      "url": "https://verona.valopers.com/",
+      "tx_page": "https://verona.valopers.com/transactions/${txHash}",
+      "account_page": "https://verona.valopers.com/account/${accountAddress}"
     }
   ],
   "images": [
@@ -218,11 +286,20 @@
     "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/xion/images/verona-main.png",
     "svg": "https://raw.githubusercontent.com/cosmos/chain-registry/master/xion/images/verona-main.svg"
   },
-  "description": "Verona is the intelligence layer for AI.",
+  "description": "Verona is a proof network. Verify a fact once at its source and reuse the proof anywhere without exposing the data underneath, so apps and AI agents can act on information users actually own.",
   "keywords": [
     "verona",
     "xion",
     "burnt",
     "mainnet"
+  ],
+  "snapshots": [
+    {
+      "url": "https://polkachu.com/tendermint_snapshots/verona",
+      "type": "pruned",
+      "compression": "lz4",
+      "checksum_available": false,
+      "provider": "Polkachu"
+    }
   ]
 }

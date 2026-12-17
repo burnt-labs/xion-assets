@@ -403,7 +403,10 @@
       "ibc": {
         "type": "go",
         "version": "v8.7.0"
-      }
+      },
+      "compatible_versions": [
+        "v20.0.0"
+      ]
     },
     {
       "name": "v21",
@@ -645,15 +648,15 @@
       },
       "cosmwasm": {
         "version": "v0.70.5",
-      "repo": "https://github.com/burnt-labs/wasmd",
-      "tag": "v0.70.5-xion.4",
+        "repo": "https://github.com/burnt-labs/wasmd",
+        "tag": "v0.70.5-xion.4",
         "enabled": true
       },
       "ibc": {
         "type": "go",
         "version": "v11",
-      "repo": "https://github.com/cosmos/ibc-go",
-      "tag": "v11.0.0-20261019144822-2757a8778d05"
+        "repo": "https://github.com/cosmos/ibc-go",
+        "tag": "v11.0.0-20261019144822-2757a8778d05"
       }
     },
     {

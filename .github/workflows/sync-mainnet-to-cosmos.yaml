@@ -76,6 +76,9 @@ jobs:
           # verUSD is priced from SBC's CoinGecko ID inside xion-assets only. Upstream
           # must not carry it (see README, "verUSD pricing reference").
           sed -i '/^ *"coingecko_id": "stable-coin-2",$/d' chain-registry/xion/assetlist.json
+          # ELYS keeps its CoinGecko ID here for dashboard pricing; upstream sets it only on the
+          # origin asset (elys), not on the IBC copy.
+          sed -i '/^ *"coingecko_id": "elys-network",$/d' chain-registry/xion/assetlist.json
           jq empty chain-registry/xion/assetlist.json
 
       - name: Check for changes and commit
