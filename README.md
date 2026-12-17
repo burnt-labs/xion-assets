@@ -15,25 +15,28 @@ Brale issues both tokens, but they are separate assets (Brale lists `SBC` and
 `verUSD` as distinct value types). It values verUSD at SBC's market USD price;
 it is not a fixed $1 price or a verUSD market quote.
 
-It is never published upstream. The sync workflows
-(`sync-mainnet-to-cosmos.yaml`, `sync-testnet-to-cosmos.yaml`) delete that line
-from the copy they send to `cosmos/chain-registry`, and the Keplr config
-(`public/keplr/cosmos/xion-mainnet.json`) carries no `coinGeckoId` for verUSD.
+It is never published upstream: leave that line out of any `cosmos/chain-registry`
+PR, and the Keplr config (`public/keplr/cosmos/xion-mainnet.json`) carries no
+`coinGeckoId` for verUSD.
 
 Once verUSD has its own CoinGecko listing, verify its API ID, replace
-`stable-coin-2` in both asset lists, remove the strip step from both sync
-workflows, add the ID to the Keplr config and the upstream registries, and
+`stable-coin-2` in both asset lists, add the ID to the Keplr config and the upstream registries, and
 remove this section.
 
 ## Upstream registry files
 
+Nothing here pushes to `cosmos/chain-registry` automatically. The sync workflows
+were removed (twiceburnt, 2026-12-17): they opened unsigned PRs from an automation
+account that were never merged. Upstream changes go in as one signed PR opened by
+hand from `burnt-labs/chain-registry`, built on upstream's current files.
+
 `public/chain-registry/xion/` and `public/chain-registry/testnets/xiontestnet2/`
-are copied wholesale into `cosmos/chain-registry` by the sync workflows, so keep
-them byte-identical to upstream apart from the lines the workflows strip
-(`stable-coin-2` on verUSD, and `elys-network` on the mainnet ELYS IBC asset).
-Fields upstream maintains (the `x` socials key, the `USDC.n` symbol for Noble
-USDC, community peers, APIs, explorers and snapshots) must not be changed here.
-Before editing, pull the current upstream file and apply your change on top of it.
+mirror upstream, apart from two CoinGecko ids kept only here for dashboard
+pricing: `stable-coin-2` on verUSD and `elys-network` on the mainnet ELYS IBC
+asset. Leave both out of upstream PRs. Fields upstream maintains (the `x`
+socials key, the `USDC.n` symbol for Noble USDC, version entry names, community
+peers, APIs, explorers and snapshots) must not be changed here. Before editing,
+pull the current upstream file and apply your change on top of it.
 
 ## Recommended IDE Setup
 
