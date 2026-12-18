@@ -71,4 +71,7 @@ When chain registry data needs manual updates:
 <!-- tribunal:learned-rules:start -->
 - Use `runs-on: ubicloud-standard-2` for direct GitHub Actions jobs; do not introduce GitHub-hosted runner labels such as `ubuntu-latest`.
 - When updating registry binaries in `chain.json` and `versions.json`, retain the leading `v` in the release download directory but omit it from the archive filename (for example, `download/v33.0.2-rc2/xiond_33.0.2-rc2_linux_amd64.tar.gz`); verify all four platform URLs resolve and their SHA-256 values match the release's `xiond-<version-without-v>-checksums.txt`.
+- For binary-only replacements within an existing upgrade entry, append the new tag to `compatible_versions` without removing still-compatible tags, retain the upgrade's height and proposal, and preserve dependency `version`/`repo`/`tag` pins unless the release changes them; keep the current `chain.json` codebase and its matching `versions.json` entry in sync.
+
+- Tribunal's data for this repository (review guidance, memory notes and feedback records) is kept at https://github.com/burnt-labs/xion-assets/tree/tribunal/data; what is kept and who can read it: https://github.com/burnt-labs/tribunal/blob/main/docs/data-policy.md. It is private: ask a Tribunal maintainer for read access.
 <!-- tribunal:learned-rules:end -->
