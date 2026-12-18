@@ -1,7 +1,10 @@
 {
   "files": {
+    "memory/INDEX.md": "be8dd4127c799aeadf9ef04cfb3202fade34181ae117f42fbf33f06cf33044bb",
+    "memory/notes/registry-dependency-replacement-pins.md": "68cc99d638f288576cbf448b746d41f5cd62b4a9fb473446390d382e4cee6dcd",
+    "memory/notes/release-archive-version-format.md": "f416e456d69cbac021c747e021a7a694f0a2602d8cbf15d3f7d85e77d86aaeb5",
     "stats.json": "f9146a1b3beb2f94e6f9b3636e785e81854dd776563f0517fcdf87c6d74eb1d5"
   },
-  "sealed": "d3ba8914e0067e5d70592e62ad9203ec58ade32c",
+  "sealed": "32754e74eda879dbcd50388a0d088aec533f9fc3",
   "version": 1
 }
