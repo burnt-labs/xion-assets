@@ -196,8 +196,6 @@
       "tag": "v14.1.0",
       "recommended_version": "v14.1.0",
       "compatible_versions": [
-        "v14.1.1",
-        "v14.1.2",
         "v14.1.0"
       ],
       "height": 3586500,
