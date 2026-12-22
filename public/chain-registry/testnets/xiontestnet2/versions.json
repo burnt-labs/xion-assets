@@ -155,11 +155,12 @@
     },
     {
       "name": "v18",
-      "tag": "v18.0.1",
-      "recommended_version": "v18.0.1",
+      "tag": "v18.0.3",
+      "recommended_version": "v18.0.3",
       "compatible_versions": [
         "v18.0.0",
-        "v18.0.1"
+        "v18.0.1",
+        "v18.0.3"
       ],
       "height": 2375000,
       "proposal": 16,
@@ -168,10 +169,10 @@
         "version": "v1.23"
       },
       "binaries": {
-        "darwin/amd64": "https://github.com/burnt-labs/xion/releases/download/v18.0.1/xiond_18.0.1_darwin_amd64.tar.gz?checksum=sha256:e1d0bde096c0bd560d816e09d615fc281cce9d6f504420990672c01288d75a02",
-        "darwin/arm64": "https://github.com/burnt-labs/xion/releases/download/v18.0.1/xiond_18.0.1_darwin_arm64.tar.gz?checksum=sha256:ea073b1d58c1a226df34b69be6c98800d3a8cd9a97771ebc1d45fdce8d96cf5c",
-        "linux/amd64": "https://github.com/burnt-labs/xion/releases/download/v18.0.1/xiond_18.0.1_linux_amd64.tar.gz?checksum=sha256:2f8b93ad016b8960234fd2fc3eb365b212517c59c19edb1ff5d964d3d5588e26",
-        "linux/arm64": "https://github.com/burnt-labs/xion/releases/download/v18.0.1/xiond_18.0.1_linux_arm64.tar.gz?checksum=sha256:b48a77972e23a459b7d1ac48e2315e3646332c4d520a8ca0364ba7c3d4aef8f2"
+        "darwin/amd64": "https://github.com/burnt-labs/xion/releases/download/v18.0.3/xiond_18.0.3_darwin_amd64.tar.gz?checksum=sha256:2b91d6f279f7d40bb5ac7d6fa6a14884393df8a662440108fe6b5cef543294ae",
+        "darwin/arm64": "https://github.com/burnt-labs/xion/releases/download/v18.0.3/xiond_18.0.3_darwin_arm64.tar.gz?checksum=sha256:0eb1fa1a8e6c391fd7340e43fe1bbcd288a8a2d3bcea0a2462d9ec7f0673cb7f",
+        "linux/amd64": "https://github.com/burnt-labs/xion/releases/download/v18.0.3/xiond_18.0.3_linux_amd64.tar.gz?checksum=sha256:2720be6135c3789e00045419c1f8221415f507228ea8c6406c46b920cd326470",
+        "linux/arm64": "https://github.com/burnt-labs/xion/releases/download/v18.0.3/xiond_18.0.3_linux_arm64.tar.gz?checksum=sha256:665b472cbe0aab9abf3f53e24e13c010e31a1bd01887b70a286038dcae7ac99b"
       },
       "sdk": {
         "type": "cosmos",
