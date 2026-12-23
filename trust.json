@@ -1,10 +1,11 @@
 {
   "files": {
-    "memory/INDEX.md": "be8dd4127c799aeadf9ef04cfb3202fade34181ae117f42fbf33f06cf33044bb",
+    "memory/INDEX.md": "c527b19e88d3d71d472a1075ec21e2b7c3312632f7d219caf02ac361c1370c97",
     "memory/notes/registry-dependency-replacement-pins.md": "68cc99d638f288576cbf448b746d41f5cd62b4a9fb473446390d382e4cee6dcd",
+    "memory/notes/registry-upstream-mirror-boundary.md": "fb0f36095ab0ba3676297f04d12748a72eb78dacc3d8cc6df63d039e3bca68a1",
     "memory/notes/release-archive-version-format.md": "f416e456d69cbac021c747e021a7a694f0a2602d8cbf15d3f7d85e77d86aaeb5",
     "stats.json": "8f325fff821f7f4424a281ec11180ffcb0d6b3a30dbfd6ad3be6746a1a43ac8b"
   },
-  "sealed": "9c69110177e62909ce79dfa4bb88d5477b9fdb20",
+  "sealed": "22f7c232a83d8c0af15ec80e1cfd6879441e9433",
   "version": 1
 }
