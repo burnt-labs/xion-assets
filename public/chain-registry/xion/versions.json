@@ -305,12 +305,13 @@
     },
     {
       "name": "v18",
-      "tag": "v18.0.1",
-      "recommended_version": "v18.0.2",
+      "tag": "v18.0.3",
+      "recommended_version": "v18.0.3",
       "compatible_versions": [
         "v18.0.0",
         "v18.0.1",
-        "v18.0.2"
+        "v18.0.2",
+        "v18.0.3"
       ],
       "height": 7020000,
       "proposal": 34,
@@ -319,10 +320,10 @@
         "version": "v1.23"
       },
       "binaries": {
-        "darwin/amd64": "https://github.com/burnt-labs/xion/releases/download/v18.0.2/xiond_18.0.2_darwin_amd64.tar.gz?checksum=sha256:a076bf6f8695ee296821add8135ce0c3600ad1edbed941f334182bd1453cd26a",
-        "darwin/arm64": "https://github.com/burnt-labs/xion/releases/download/v18.0.2/xiond_18.0.2_darwin_arm64.tar.gz?checksum=sha256:b4421816398ebb6e29ae90ce9ac7ba5aef89fd88955900b6ab1003176e78d19c",
-        "linux/amd64": "https://github.com/burnt-labs/xion/releases/download/v18.0.2/xiond_18.0.2_linux_amd64.tar.gz?checksum=sha256:68f5d3af9699b233d5d2f3981cecef947fb5bbd3ae37f0e0b2f649cd08f71b01",
-        "linux/arm64": "https://github.com/burnt-labs/xion/releases/download/v18.0.2/xiond_18.0.2_linux_arm64.tar.gz?checksum=sha256:6624c3473c5415f7e12a6cc1fc1b51741319c24bc231fd04cf8353a9754c1ce6"
+        "darwin/amd64": "https://github.com/burnt-labs/xion/releases/download/v18.0.3/xiond_18.0.3_darwin_amd64.tar.gz?checksum=sha256:2b91d6f279f7d40bb5ac7d6fa6a14884393df8a662440108fe6b5cef543294ae",
+        "darwin/arm64": "https://github.com/burnt-labs/xion/releases/download/v18.0.3/xiond_18.0.3_darwin_arm64.tar.gz?checksum=sha256:0eb1fa1a8e6c391fd7340e43fe1bbcd288a8a2d3bcea0a2462d9ec7f0673cb7f",
+        "linux/amd64": "https://github.com/burnt-labs/xion/releases/download/v18.0.3/xiond_18.0.3_linux_amd64.tar.gz?checksum=sha256:2720be6135c3789e00045419c1f8221415f507228ea8c6406c46b920cd326470",
+        "linux/arm64": "https://github.com/burnt-labs/xion/releases/download/v18.0.3/xiond_18.0.3_linux_arm64.tar.gz?checksum=sha256:665b472cbe0aab9abf3f53e24e13c010e31a1bd01887b70a286038dcae7ac99b"
       },
       "sdk": {
         "type": "cosmos",
@@ -343,11 +344,12 @@
     },
     {
       "name": "v19",
-      "tag": "v19.0.2",
-      "recommended_version": "v19.0.2",
+      "tag": "v19.0.3",
+      "recommended_version": "v19.0.3",
       "compatible_versions": [
         "v19.0.1",
-        "v19.0.2"
+        "v19.0.2",
+        "v19.0.3"
       ],
       "height": 9150000,
       "proposal": 40,
@@ -356,10 +358,10 @@
         "version": "v1.23"
       },
       "binaries": {
-        "darwin/amd64": "https://github.com/burnt-labs/xion/releases/download/v19.0.2/xiond_19.0.2_darwin_amd64.tar.gz?checksum=sha256:edda13aec2274f1eceb933874a885d055b14acbbe0de21ba61ed9c25c64813d6",
-        "darwin/arm64": "https://github.com/burnt-labs/xion/releases/download/v19.0.2/xiond_19.0.2_darwin_arm64.tar.gz?checksum=sha256:7b94d2fdf1baa1d3dff4f947858a2bac684257be27f8bf179fb973ee8dd4fdb8",
-        "linux/amd64": "https://github.com/burnt-labs/xion/releases/download/v19.0.2/xiond_19.0.2_linux_amd64.tar.gz?checksum=sha256:6072ce81d08f77f98e2d2ae7726007eca18579ea2b1690b5f76b4df782690dcb",
-        "linux/arm64": "https://github.com/burnt-labs/xion/releases/download/v19.0.2/xiond_19.0.2_linux_arm64.tar.gz?checksum=sha256:0a55360653b596da5ace43c3b4a3fef6c9785bfe0e73405f591768b449af0e70"
+        "darwin/amd64": "https://github.com/burnt-labs/xion/releases/download/v19.0.3/xiond_19.0.3_darwin_amd64.tar.gz?checksum=sha256:5185bcc0a04bcc290644b13d4bf31e87d8764140604f521105d522a7448c9b4b",
+        "darwin/arm64": "https://github.com/burnt-labs/xion/releases/download/v19.0.3/xiond_19.0.3_darwin_arm64.tar.gz?checksum=sha256:20ecc0a07875d50018d6e68193e67a0dd650f9597be233bebe4e851dd601eb0e",
+        "linux/amd64": "https://github.com/burnt-labs/xion/releases/download/v19.0.3/xiond_19.0.3_linux_amd64.tar.gz?checksum=sha256:999f2d3e7ef50d4bd91f59708742d43123302bd215e1556cad8213c94b0fa7e3",
+        "linux/arm64": "https://github.com/burnt-labs/xion/releases/download/v19.0.3/xiond_19.0.3_linux_arm64.tar.gz?checksum=sha256:55767d43a04a610515a850fbdcfc1510e8337233d0563be1b7ecc318a2ad0330"
       },
       "sdk": {
         "type": "cosmos",
@@ -380,8 +382,12 @@
     },
     {
       "name": "v20",
-      "tag": "v20.0.0",
-      "recommended_version": "v20.0.0",
+      "tag": "v20.0.1",
+      "recommended_version": "v20.0.1",
+      "compatible_versions": [
+        "v20.0.0",
+        "v20.0.1"
+      ],
       "height": 10930000,
       "proposal": 44,
       "language": {
@@ -389,10 +395,10 @@
         "version": "v1.23"
       },
       "binaries": {
-        "darwin/amd64": "https://github.com/burnt-labs/xion/releases/download/v20.0.0/xiond_20.0.0_darwin_amd64.tar.gz?checksum=sha256:7476525f27194809a45e920bc6f7e934e64fdc58ab29007fe1f502c6cfc10265",
-        "darwin/arm64": "https://github.com/burnt-labs/xion/releases/download/v20.0.0/xiond_20.0.0_darwin_arm64.tar.gz?checksum=sha256:75ed3db62375fe0acddf72f72c2a9f7d4a70ddba2d4480bc08032caccd09a8eb",
-        "linux/amd64": "https://github.com/burnt-labs/xion/releases/download/v20.0.0/xiond_20.0.0_linux_amd64.tar.gz?checksum=sha256:a7a63a81e6a8095aa532e58f79b98164a7fbdffd0d0f6c98250880dc1c061a0b",
-        "linux/arm64": "https://github.com/burnt-labs/xion/releases/download/v20.0.0/xiond_20.0.0_linux_arm64.tar.gz?checksum=sha256:4c452a48078687b45b95710ccbe506b0e4cb186329b0bac243d3721a624a1001"
+        "darwin/amd64": "https://github.com/burnt-labs/xion/releases/download/v20.0.1/xiond_20.0.1_darwin_amd64.tar.gz?checksum=sha256:e0742493c8bce75b9d81daba775fccefe2a6fc23d26b2c9130935727d0eb7aa2",
+        "darwin/arm64": "https://github.com/burnt-labs/xion/releases/download/v20.0.1/xiond_20.0.1_darwin_arm64.tar.gz?checksum=sha256:07d128987e9d23e27b21ae43cb3bf7316aebc441e9f022d790233ea8e15b9ac6",
+        "linux/amd64": "https://github.com/burnt-labs/xion/releases/download/v20.0.1/xiond_20.0.1_linux_amd64.tar.gz?checksum=sha256:94c9d6b58302bf9e35067e5a2ef510513393d52b97e226067e9a75c7678a9c09",
+        "linux/arm64": "https://github.com/burnt-labs/xion/releases/download/v20.0.1/xiond_20.0.1_linux_arm64.tar.gz?checksum=sha256:bec57b50820f7b89f869bdd68d265a3ecfedef1fd306a8a3e534ef88912be316"
       },
       "sdk": {
         "type": "cosmos",
@@ -413,11 +419,12 @@
     },
     {
       "name": "v21",
-      "tag": "v21.0.1",
-      "recommended_version": "v21.0.1",
+      "tag": "v21.0.2",
+      "recommended_version": "v21.0.2",
       "compatible_versions": [
         "v21.0.0",
-        "v21.0.1"
+        "v21.0.1",
+        "v21.0.2"
       ],
       "height": 12690000,
       "proposal": 47,
@@ -426,10 +433,10 @@
         "version": "v1.24"
       },
       "binaries": {
-        "darwin/amd64": "https://github.com/burnt-labs/xion/releases/download/v21.0.1/xiond_21.0.1_darwin_amd64.tar.gz?checksum=sha256:22aa1231d284db86b1f44df4a814e8520ff4f6d1d9eaf21dad8079b1b4f6b4ef",
-        "darwin/arm64": "https://github.com/burnt-labs/xion/releases/download/v21.0.1/xiond_21.0.1_darwin_arm64.tar.gz?checksum=sha256:0687ba93ed57c2658b54f217b53c20dca19491487898b782baeb20ab55d87cb6",
-        "linux/amd64": "https://github.com/burnt-labs/xion/releases/download/v21.0.1/xiond_21.0.1_linux_amd64.tar.gz?checksum=sha256:22872984ffb13cef3a79fd7ee923014835f5b17b69952e4fd86a5bf053bd49d9",
-        "linux/arm64": "https://github.com/burnt-labs/xion/releases/download/v21.0.1/xiond_21.0.1_linux_arm64.tar.gz?checksum=sha256:0ffb44d064e8adc7bca8d883da8f168a6e19fd2e265cfdb6d2224adcdeb6b663"
+        "darwin/amd64": "https://github.com/burnt-labs/xion/releases/download/v21.0.2/xiond_21.0.2_darwin_amd64.tar.gz?checksum=sha256:1fc29ce7c81d602c6daf34ef28bbbc28034e86da813cf9e57f192e6acd6998fb",
+        "darwin/arm64": "https://github.com/burnt-labs/xion/releases/download/v21.0.2/xiond_21.0.2_darwin_arm64.tar.gz?checksum=sha256:fa4ee6e87a30d53c9d0405f3f7820747a3c44f97882b9463b7cb2ff8fe7491e7",
+        "linux/amd64": "https://github.com/burnt-labs/xion/releases/download/v21.0.2/xiond_21.0.2_linux_amd64.tar.gz?checksum=sha256:2ac1561bd88b5a0fc4854c346f58ac3b3779e80b09b5b7cec59c0c0ed531fc6a",
+        "linux/arm64": "https://github.com/burnt-labs/xion/releases/download/v21.0.2/xiond_21.0.2_linux_arm64.tar.gz?checksum=sha256:53b4a5fb6477fe311e2a19d08696a16f2c2a87dae55c42b150ecdcdcac706294"
       },
       "sdk": {
         "type": "cosmos",
