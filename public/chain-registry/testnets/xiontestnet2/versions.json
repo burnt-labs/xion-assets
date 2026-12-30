@@ -816,6 +816,48 @@
         "repo": "https://github.com/cosmos/ibc-go",
         "tag": "v11.0.0-20261019144822-2757a8778d05"
       }
+    },
+    {
+      "name": "v36",
+      "tag": "v36.0.0-rc4",
+      "recommended_version": "v36.0.0-rc4",
+      "compatible_versions": [
+        "v36.0.0-rc4"
+      ],
+      "height": 22544000,
+      "proposal": 75,
+      "language": {
+        "type": "go",
+        "version": "v1.26.12"
+      },
+      "binaries": {
+        "darwin/amd64": "https://github.com/burnt-labs/xion/releases/download/v36.0.0-rc4/xiond_36.0.0-rc4_darwin_amd64.tar.gz?checksum=sha256:789aaf0c323fd68dae9509c56e2caeb718fa7d43c0bd57b5db494e1fff6ebdac",
+        "darwin/arm64": "https://github.com/burnt-labs/xion/releases/download/v36.0.0-rc4/xiond_36.0.0-rc4_darwin_arm64.tar.gz?checksum=sha256:709b1226873cac25a8d74947ceade2b2dabe3ac227b8984e312a549a4f993742",
+        "linux/amd64": "https://github.com/burnt-labs/xion/releases/download/v36.0.0-rc4/xiond_36.0.0-rc4_linux_amd64.tar.gz?checksum=sha256:2693f733a04e22f7dff78b9ae65aee050803a613a032bf176095f0c76c49ef19",
+        "linux/arm64": "https://github.com/burnt-labs/xion/releases/download/v36.0.0-rc4/xiond_36.0.0-rc4_linux_arm64.tar.gz?checksum=sha256:02f70ef3eb72296a42575f04f020bac19010d694304271ac2ceaabe4bc2f249a"
+      },
+      "sdk": {
+        "type": "cosmos",
+        "version": "v0.55.2",
+        "repo": "https://github.com/burnt-labs/cosmos-sdk",
+        "tag": "v0.55.2-xion.2"
+      },
+      "consensus": {
+        "type": "cometbft",
+        "version": "v0.40.1"
+      },
+      "cosmwasm": {
+        "version": "v0.70.6",
+        "repo": "https://github.com/burnt-labs/wasmd",
+        "tag": "v0.70.6-xion.1",
+        "enabled": true
+      },
+      "ibc": {
+        "type": "go",
+        "version": "v11",
+        "repo": "https://github.com/cosmos/ibc-go",
+        "tag": "v11.0.0-20261019144822-2757a8778d05"
+      }
     }
   ]
 }
