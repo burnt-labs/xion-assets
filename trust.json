@@ -1,12 +1,13 @@
 {
   "files": {
-    "memory/INDEX.md": "d9a4921cf95358801728dca60041f97edadf56692b32609db44c653a82af5a53",
+    "memory/INDEX.md": "67f81044890d7ecc5c6cc5581a840478782bb31b4b6b917f88a44a828ea85bf2",
     "memory/notes/codeowners-team-slug-format.md": "3c4c44aa485417984216c35fd51c510c044a6e883e6919c490b0e1d61fc57c4b",
     "memory/notes/registry-dependency-replacement-pins.md": "68cc99d638f288576cbf448b746d41f5cd62b4a9fb473446390d382e4cee6dcd",
+    "memory/notes/registry-historical-binary-replay-gate.md": "00028a49c0f96d26e59ae30c51943d7abeb66de9cf70e27f11a80ea95ac65efa",
     "memory/notes/registry-upstream-mirror-boundary.md": "fb0f36095ab0ba3676297f04d12748a72eb78dacc3d8cc6df63d039e3bca68a1",
-    "memory/notes/release-archive-version-format.md": "f416e456d69cbac021c747e021a7a694f0a2602d8cbf15d3f7d85e77d86aaeb5",
+    "memory/notes/release-archive-version-format.md": "c7960c0c04603f864cd8c861e17e9ff25396ec1a92c771e54cedaed9f52dd89c",
     "stats.json": "8ca69f97a31b6234cd3016aa0ea657c42a0e153434f4aa9f98afa1dc97fdf8b1"
   },
-  "sealed": "d8318bc1cc9b6e67f09c6a90bbf6ad10f669ee65",
+  "sealed": "8d7c016a3bbbf2b4db5d84ecf1fa96cd11fde5e1",
   "version": 1
 }

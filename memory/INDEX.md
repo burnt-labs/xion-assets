@@ -3,6 +3,7 @@
 _Generated; do not edit by hand. Read full notes with memory_read._
 
 ## convention
+- **Historical binary replacements are gated by network replay coverage** (`registry-historical-binary-replay-gate`) ["public/chain-registry/**/versions.json"] — Historical entries move to rebuilt patch releases only after
 - **Served registry mirrors preserve upstream fields with local pricing exceptions** (`registry-upstream-mirror-boundary`) ["public/chain-registry/**"] — The mainnet and testnet registry directories mirror upstream
 
 ## gotcha
